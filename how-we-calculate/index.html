@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>How We Calculate Divorce Costs: Formula and Sources – DivorceCostBreakdown</title>
+<meta name="description" content="Exactly how our divorce cost estimates are built: the formula, the hours assumed, where each number comes from, how it compares with national surveys, and what we do not know."/>
+<meta name="robots" content="index,follow"/>
+<link rel="canonical" href="https://www.divorcecostbreakdown.com/how-we-calculate/"/>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4073124583870713" crossorigin="anonymous"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@600;700;800&display=swap" rel="stylesheet"/>
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --teal:#0d9488;--teal-light:#ccfbf1;--teal-dark:#0f766e;--teal-darker:#115e59;
+  --slate-900:#0f172a;--slate-800:#1e293b;--slate-700:#334155;--slate-600:#475569;
+  --slate-400:#94a3b8;--slate-200:#e2e8f0;--slate-100:#f1f5f9;
+  --white:#ffffff;--bg:#f8fafc;
+  --shadow-md:0 4px 16px rgba(0,0,0,.08);
+  --r-lg:20px;--r-xl:28px;
+  --font:'Inter',system-ui,sans-serif;
+  --display:'Space Grotesk',system-ui,sans-serif;
+}
+body{font-family:var(--font);background:var(--bg);color:var(--slate-900);line-height:1.7;font-size:16px;min-height:100vh}
+body::before{content:'';position:fixed;inset:0;background:linear-gradient(135deg,#f0fdfa 0%,#f8fafc 50%,#f0f4ff 100%);z-index:-1}
+.site-header{background:rgba(255,255,255,.92);backdrop-filter:blur(14px);border-bottom:1px solid rgba(255,255,255,.8);padding:0 1.5rem;display:flex;align-items:center;justify-content:space-between;height:62px;position:sticky;top:0;z-index:300;box-shadow:0 2px 12px rgba(13,148,136,.08)}
+.logo{font-family:var(--display);font-weight:800;font-size:18px;color:var(--teal-dark);text-decoration:none;letter-spacing:-.5px;display:flex;align-items:center;gap:9px}
+.logo-icon{width:34px;height:34px;border-radius:9px;background:linear-gradient(135deg,var(--teal-dark),var(--teal-darker));display:flex;align-items:center;justify-content:center;font-size:18px;flex-shrink:0}
+.header-nav{display:flex;align-items:center;gap:4px}
+.header-nav-link{font-size:13px;font-weight:600;color:var(--slate-600);text-decoration:none;padding:5px 12px;border-radius:20px;transition:all .15s}
+.header-nav-link:hover,.header-nav-link.active{background:var(--teal-light);color:var(--teal-darker)}
+.container{max-width:780px;margin:0 auto;padding:0 1.25rem}
+.hero{padding:3rem 0 2rem;text-align:center}
+.hero-eyebrow{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.1em;color:var(--teal);margin-bottom:.75rem}
+.hero h1{font-family:var(--display);font-size:clamp(1.8rem,4vw,2.6rem);font-weight:800;color:var(--slate-900);line-height:1.15;letter-spacing:-.02em;margin-bottom:1rem}
+.hero p{font-size:1.05rem;color:var(--slate-600);max-width:600px;margin:0 auto}
+.content-section{background:rgba(255,255,255,.85);border:1px solid var(--slate-200);border-radius:var(--r-xl);padding:2rem 2.5rem;margin:1.5rem 0;box-shadow:var(--shadow-md)}
+.content-section h2{font-family:var(--display);font-size:1.25rem;font-weight:800;color:var(--slate-900);margin-bottom:1rem}
+.content-section p{color:var(--slate-700);margin-bottom:1rem;line-height:1.75}
+.content-section p:last-child{margin-bottom:0}
+.content-section ul{padding-left:1.4rem;color:var(--slate-700)}
+.content-section li{margin-bottom:.5rem;line-height:1.7}
+.contact-box{background:var(--teal-light);border:1px solid rgba(13,148,136,.2);border-radius:var(--r-lg);padding:1.5rem 2rem;margin:1.5rem 0;text-align:center}
+.contact-box p{color:var(--teal-darker);font-size:.95rem}
+.contact-box a{color:var(--teal-dark);font-weight:700;text-decoration:none}
+.contact-box a:hover{text-decoration:underline}
+footer{background:rgba(255,255,255,.8);backdrop-filter:blur(8px);border-top:1px solid var(--slate-200);padding:1.5rem;text-align:center;font-size:13px;color:var(--slate-400);margin-top:2rem}
+footer a{color:var(--slate-400);text-decoration:none}
+footer a:hover{color:var(--slate-900)}
+</style>
+</head>
+<body>
+<header class="site-header">
+  <a href="/" class="logo" aria-label="DivorceCostBreakdown home">
+    <div class="logo-icon">⚖️</div>
+    DivorceCostBreakdown
+  </a>
+  <nav class="header-nav">
+    <a href="/blog/" class="header-nav-link">Blog</a>
+    <a href="/about.html" class="header-nav-link">About</a>
+  </nav>
+</header>
+
+<div class="container">
+  <div class="hero">
+    <div class="hero-eyebrow">Methodology</div>
+    <h1>How We Calculate Divorce Costs</h1>
+    <p>Most cost calculators hide their math. Here is ours: the formula, the assumptions behind it, where each input comes from, and what we do not know.</p>
+  </div>
+
+  <div class="content-section">
+    <h2>The short version</h2>
+    <p>Every estimate is built from three things: your state's <strong>court filing fee</strong>, an <strong>attorney hourly rate</strong>, and the <strong>number of attorney hours</strong> your situation is likely to need, plus a few fixed extras such as mediation and court costs. You can override the hourly rate with a quote from a real lawyer. Everything below is checked against national surveys, and we show results as a planning range, not a promise.</p>
+  </div>
+
+  <div class="content-section">
+    <h2>The formula</h2>
+    <ul>
+      <li><strong>Uncontested, with a lawyer:</strong> filing fee + 10 attorney hours × hourly rate + $150 for documents and notary.</li>
+      <li><strong>Uncontested, online service:</strong> filing fee + about $550 for the service + $150.</li>
+      <li><strong>Mediation only:</strong> filing fee + about $1,500 (your share of the mediator) + $150.</li>
+      <li><strong>Collaborative:</strong> filing fee + 14 attorney hours × rate + $150.</li>
+      <li><strong>Contested:</strong> filing fee + attorney hours × rate + $2,500 mediation (your share) + $800 court costs + $500 miscellaneous, plus $3,250 if a guardian ad litem is involved.</li>
+    </ul>
+    <p>For a contested case, attorney hours start at 20 and increase with complexity: disputed custody (+30), guardian ad litem (+45), minor / major / complex asset disputes (+10 / +25 / +50), combined assets over $500,000 (+15) or over $1 million (+20 more), marriages over 10 years (+8) or over 20 years (+12 more), and disputed alimony (+15).</p>
+    <p><strong>Worked example, Texas.</strong> The filing fee range is $250–$350, so we use the midpoint, $300. The attorney rate is $375/hour. An uncontested divorce with a lawyer is $300 + (10 × $375) + $150 = $4,200. A contested divorce that settles, with no custody or asset disputes, is $300 + (20 × $375) + $2,500 + $800 + $500 = $11,600 (rounded on the state page).</p>
+    <p><strong>Worked example, Ohio.</strong> Filing fee midpoint $300, rate $286/hour: uncontested with a lawyer is about $3,300, and contested that settles is about $9,800.</p>
+  </div>
+
+  <div class="content-section">
+    <h2>Where each input comes from</h2>
+    <ul>
+      <li><strong>Filing fees:</strong> published state fee tables (DivorcePlus, 2026, attorney-reviewed), compared against FindLaw and checked for consistency. Fees vary by county, so we use the midpoint of the state range in the calculator and show the range on each state page.</li>
+      <li><strong>Attorney hourly rate:</strong> Clio's Legal Trends Report. The 2026 national average for family-law attorneys is about $344/hour. State-level averages are available for only some states, so we use them where we have them (New York about $423, California about $410, Texas about $375, Ohio about $286) and the national average everywhere else. We do not invent state rates.</li>
+      <li><strong>Attorney hours:</strong> derived from the Martindale-Nolo divorce cost survey (2019): its average costs divided by the average rates at the time imply roughly 15 hours for an uncontested case with a lawyer, about 40 for a contested case that settles, and about 75 for a trial. We use 10 hours for uncontested because many uncontested cases use limited-scope or flat-fee help.</li>
+      <li><strong>Mediation, guardian ad litem, custody evaluation:</strong> ranges reported across several 2026 cost guides: mediators about $150–$400/hour with a total of about $3,000–$8,000 (usually split), guardian ad litem about $1,500–$5,000 or more, custody evaluation about $3,000–$10,000.</li>
+      <li><strong>Residency, waiting period, property rules:</strong> the same published state tables, with the exceptions noted on each state page.</li>
+    </ul>
+  </div>
+
+  <div class="content-section">
+    <h2>How it compares with national surveys</h2>
+    <p>The Martindale-Nolo survey found an uncontested divorce with a lawyer averaged about $4,100 and a contested divorce that settled averaged about $10,600; trials averaged $20,400–$23,300. Our defaults land at roughly $3,300–$4,700 for uncontested and $9,800–$12,600 for contested-and-settled across states, in line with the survey once you account for the lower fee and rate in some states and the fact that rates have risen since 2019.</p>
+  </div>
+
+  <div class="content-section">
+    <h2>What we do not know</h2>
+    <ul>
+      <li>We do not have reliable attorney rates for every state, so most states use the national average. If your lawyer quoted you a rate, enter it in the calculator.</li>
+      <li>We do not have verified county-by-county fees, so we show state ranges and send you to your clerk for the exact fee.</li>
+      <li>The calculator's "likely range" is the estimate multiplied by 0.75 to 1.4. It is a planning band, not a statistical confidence interval.</li>
+      <li>Your real cost depends on how much you and your spouse agree. No calculator can predict that.</li>
+    </ul>
+  </div>
+
+  <div class="content-section">
+    <h2>Updates and corrections</h2>
+    <p>State pages say when their facts were last checked, currently December 2026. We recheck fees and waiting periods periodically because courts change them. If you find a mistake, email <a href="mailto:hello@divorcecostbreakdown.com">hello@divorcecostbreakdown.com</a> with the page and a link to the official source, and we will fix it and update the date.</p>
+    <p>This site is for general information and is not legal advice. For your situation, consult a licensed attorney in your state.</p>
+  </div>
+</div>
+<footer>
+  <p>© 2026 DivorceCostBreakdown &nbsp;·&nbsp; For informational purposes only &nbsp;·&nbsp; Not legal advice &nbsp;·&nbsp;
+  <a href="/privacy.html">Privacy Policy</a> &nbsp;·&nbsp; <a href="/terms.html">Terms</a> &nbsp;·&nbsp; <a href="/about.html">About</a> &nbsp;·&nbsp; <a href="/how-we-calculate/">How we calculate</a></p>
+</footer>
+</body>
+</html>
