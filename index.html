@@ -13,16 +13,10 @@
 <meta property="og:type" content="website"/>
 <meta property="og:url" content="https://www.divorcecostbreakdown.com/"/>
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"WebApplication","name":"Divorce Cost Estimator","description":"Free calculator estimating total divorce costs including attorney fees, court costs, and mediation by US state.","applicationCategory":"LegalApplication","operatingSystem":"Web","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}
+{"@context": "https://schema.org", "@type": "WebApplication", "name": "Divorce Cost Estimator", "description": "Free calculator estimating total divorce costs including attorney fees, court costs, and mediation by US state.", "applicationCategory": "LegalApplication", "operatingSystem": "Web", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}
 </script>
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
-{"@type":"Question","name":"How much does a divorce cost in the US?","acceptedAnswer":{"@type":"Answer","text":"The average contested divorce in the US costs $15,000–$30,000 per spouse when children and significant assets are involved. An uncontested divorce where both parties agree on everything can cost as little as $500–$1,500 in court filing fees. The biggest driver of cost is whether you hire attorneys and how contested the divorce is."}},
-{"@type":"Question","name":"What is the difference between contested and uncontested divorce?","acceptedAnswer":{"@type":"Answer","text":"An uncontested divorce means both spouses agree on all terms — division of assets, debts, child custody, and alimony. A contested divorce means you disagree on one or more issues and need a judge to decide. Uncontested divorces cost $500–$3,000 total versus $10,000–$50,000+ for contested."}},
-{"@type":"Question","name":"How much do divorce attorneys charge per hour?","acceptedAnswer":{"@type":"Answer","text":"Divorce attorney hourly rates in 2026 range from $150–$500/hour depending on location. Major metros like NYC, LA, and Chicago average $300–$500/hour. Mid-size cities average $200–$350/hour. Rural areas average $150–$250/hour."}},
-{"@type":"Question","name":"Can I get a divorce without a lawyer?","acceptedAnswer":{"@type":"Answer","text":"Yes — if your divorce is uncontested and relatively simple, you can file yourself using your state's court forms, or use an online divorce service ($300–$800) to prepare your paperwork."}},
-{"@type":"Question","name":"How long does a divorce take?","acceptedAnswer":{"@type":"Answer","text":"Uncontested divorce: 3–6 months. Contested without children: 6–12 months. Contested with children and significant assets: 1–3 years. The longer it takes, the more it costs in attorney fees."}}
-]}
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How much does a divorce cost in the US?", "acceptedAnswer": {"@type": "Answer", "text": "The Martindale-Nolo survey found a national average of about $11,300 (median $7,000). An uncontested divorce with a lawyer averaged about $4,100 and a contested divorce that settled about $10,600. Trials averaged $20,400–$23,300, and lawyer rates have risen since. Filing without a lawyer costs the court fee (about $80–$450 by state) plus roughly $200–$900 if you use an online service."}}, {"@type": "Question", "name": "What is the difference between contested and uncontested divorce?", "acceptedAnswer": {"@type": "Answer", "text": "An uncontested divorce means both spouses agree on all terms: property, debts, child custody and support, and alimony. A contested divorce means you disagree on one or more issues and need a judge to decide. Uncontested cases cost from a few hundred dollars (DIY) to about $4,100 with a lawyer, versus about $10,600 or more for a contested case that settles and $20,000 or more at trial."}}, {"@type": "Question", "name": "How much do divorce attorneys charge per hour?", "acceptedAnswer": {"@type": "Answer", "text": "Clio's 2026 report puts the average family-law attorney rate at about $344 per hour. In states with published data, averages range from about $286 in Ohio to about $423 in New York. Rates vary by city and attorney experience."}}, {"@type": "Question", "name": "Can I get a divorce without a lawyer?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. If your divorce is uncontested and relatively simple, you can file yourself using your state's court forms, or use an online divorce service (roughly $200–$900) to prepare the paperwork."}}, {"@type": "Question", "name": "How long does a divorce take?", "acceptedAnswer": {"@type": "Answer", "text": "Uncontested divorces often take 3–6 months, but 6–12 months or more in states that require a long wait or separation, such as California and North Carolina. Contested cases commonly take 6–14 months, and 1–3 years when custody or major assets are disputed. The longer it takes, the more it costs in attorney fees."}}]}
 </script>
 <!-- Google AdSense Auto Ads -->
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4073124583870713" crossorigin="anonymous"></script>
@@ -836,7 +830,7 @@ footer a:hover{color:#fff}
 
   <div class="hero">
     <div class="hero-eyebrow">
-      <span class="hero-line"></span>Free · Instant · 100% Private<span class="hero-line"></span>
+      <span class="hero-line"></span>Free · Instant · Your inputs stay in your browser<span class="hero-line"></span>
     </div>
     <h1>Divorce Cost Estimator —<br/><em>What Will It Actually Cost?</em></h1>
     <p>Get a realistic, state-specific estimate of your total divorce cost — attorney fees, court costs, mediation, and more. See exactly how much you save by going uncontested, and get a personalized action plan.</p>
@@ -984,7 +978,7 @@ footer a:hover{color:#fff}
               <div class="field">
                 <label for="attorney-type">
                   Legal approach
-                  <span class="tooltip-hint" data-tip="Self-filing is cheapest but only suitable for fully agreed, simple divorces. Online services prepare your paperwork for ~$300–$800.">ⓘ</span>
+                  <span class="tooltip-hint" data-tip="Self-filing is cheapest but only suitable for fully agreed, simple divorces. Online services prepare your paperwork for roughly $200–$900.">ⓘ</span>
                 </label>
                 <select id="attorney-type">
                   <option value="self">Self-represented (pro se)</option>
@@ -993,6 +987,13 @@ footer a:hover{color:#fff}
                   <option value="collaborative">Collaborative divorce</option>
                   <option value="attorney" selected>Full attorney representation</option>
                 </select>
+              </div>
+              <div class="field">
+                <label for="rate-override">
+                  Your attorney's hourly rate (optional)
+                  <span class="tooltip-hint" data-tip="Leave blank to use the average for your state. If a lawyer quoted you a rate, enter it here for a more accurate estimate.">ⓘ</span>
+                </label>
+                <input type="number" id="rate-override" min="0" max="2000" step="10" placeholder="Default: state average" inputmode="numeric"/>
               </div>
               <div class="field">
                 <label for="alimony">Alimony / spousal support</label>
@@ -1158,49 +1159,54 @@ footer a:hover{color:#fff}
     <h2>How much does a divorce cost in the US in 2026?</h2>
     <p>The total cost of a divorce in the United States varies enormously based on three main factors: whether it's contested or uncontested, your state, and whether you hire attorneys. Here's the realistic range:</p>
     <ul>
-      <li><strong>Uncontested divorce, no attorney:</strong> $500–$1,500 (court filing fees only)</li>
-      <li><strong>Uncontested divorce, online service:</strong> $800–$2,500 (filing fees + document prep)</li>
-      <li><strong>Contested divorce, mediation only:</strong> $3,000–$8,000</li>
-      <li><strong>Contested divorce, attorneys, no children:</strong> $8,000–$20,000 per spouse</li>
-      <li><strong>Contested divorce with children and asset disputes:</strong> $15,000–$50,000+ per spouse</li>
+      <li><strong>Uncontested divorce, DIY or online service:</strong> the court filing fee (about $80–$450 by state) plus roughly $200–$900 for an online service</li>
+      <li><strong>Uncontested divorce, with a lawyer:</strong> about $1,500–$6,000 (the Martindale-Nolo survey average was about $4,100)</li>
+      <li><strong>Mediation:</strong> private mediation commonly totals about $3,000–$8,000, usually split between spouses</li>
+      <li><strong>Contested divorce that settles:</strong> an average of about $10,600 in the Martindale-Nolo survey, and more today as lawyer rates have risen</li>
+      <li><strong>Contested divorce that goes to trial:</strong> $20,400–$23,300 on average in that survey, and $50,000 or more for high-conflict cases with custody and asset disputes</li>
     </ul>
-    <p>The single biggest driver of cost is attorney hours. Divorce attorneys charge $150–$500/hour depending on location. A contested divorce typically requires 30–100+ attorney hours per spouse.</p>
+    <p>The single biggest driver of cost is attorney hours. Clio's 2026 report puts the average family-law attorney rate at about $344 per hour, and state data ranges from about $286 in Ohio to about $423 in New York. Dividing the survey's settled and trial averages by typical rates implies roughly 40 attorney hours for a contested case that settles and 75 or more for a trial.</p>
 
-    <h2>Divorce filing fees by state (2026)</h2>
+    <h2>Divorce filing fees and waiting periods by state (2026)</h2>
     <table class="state-table">
-      <thead><tr><th>State</th><th>Filing Fee</th><th>Avg Attorney Rate</th><th>Waiting Period</th></tr></thead>
+      <thead><tr><th>State</th><th>Filing Fee</th><th>Waiting Period</th><th>Uncontested, with a lawyer (est.)</th></tr></thead>
       <tbody>
-        <tr><td>California</td><td>$435–$450</td><td>$300–$500/hr</td><td>6 months</td></tr>
-        <tr><td>New York</td><td>$210–$335</td><td>$300–$500/hr</td><td>None</td></tr>
-        <tr><td>Texas</td><td>$250–$350</td><td>$200–$400/hr</td><td>60 days</td></tr>
-        <tr><td>Florida</td><td>$408</td><td>$200–$350/hr</td><td>None</td></tr>
-        <tr><td>Illinois</td><td>$215–$388</td><td>$250–$450/hr</td><td>None</td></tr>
-        <tr><td>Georgia</td><td>$200–$220</td><td>$200–$350/hr</td><td>30 days</td></tr>
-        <tr><td>Ohio</td><td>$150–$200</td><td>$150–$300/hr</td><td>None</td></tr>
-        <tr><td>Mississippi</td><td>$50–$100</td><td>$150–$250/hr</td><td>60 days</td></tr>
+        <tr><td><a href="/divorce-cost-california/">California</a></td><td>$435</td><td>6 months</td><td>about $4,700</td></tr>
+        <tr><td><a href="/divorce-cost-new-york/">New York</a></td><td>$335</td><td>None</td><td>about $4,700</td></tr>
+        <tr><td><a href="/divorce-cost-texas/">Texas</a></td><td>$250–$350</td><td>60 days</td><td>about $4,200</td></tr>
+        <tr><td><a href="/divorce-cost-florida/">Florida</a></td><td>$400–$420</td><td>20 days</td><td>about $4,000</td></tr>
+        <tr><td><a href="/divorce-cost-illinois/">Illinois</a></td><td>$250–$400</td><td>None</td><td>about $3,900</td></tr>
+        <tr><td><a href="/divorce-cost-pennsylvania/">Pennsylvania</a></td><td>$200–$350</td><td>90 days</td><td>about $3,850</td></tr>
+        <tr><td><a href="/divorce-cost-ohio/">Ohio</a></td><td>$200–$400</td><td>30–90 days</td><td>about $3,300</td></tr>
+        <tr><td><a href="/divorce-cost-georgia/">Georgia</a></td><td>$200–$230</td><td>31 days</td><td>about $3,800</td></tr>
+        <tr><td><a href="/divorce-cost-north-carolina/">North Carolina</a></td><td>$225</td><td>1-year separation</td><td>about $3,800</td></tr>
+        <tr><td><a href="/divorce-cost-michigan/">Michigan</a></td><td>$175–$255</td><td>60 days</td><td>about $3,800</td></tr>
+        <tr><td><a href="/divorce-cost-washington/">Washington</a></td><td>$290–$320</td><td>90 days</td><td>about $3,900</td></tr>
+        <tr><td><a href="/divorce-cost-mississippi/">Mississippi</a></td><td>$100–$150</td><td>60 days</td><td>about $3,700</td></tr>
       </tbody>
     </table>
+    <p style="font-size:.85rem;opacity:.8">Fees are approximate and vary by county. Waiting periods are general rules with exceptions. Checked December 2026; see <a href="/how-we-calculate/">how we calculate</a> and each state page for sources.</p>
 
     <h2>How to dramatically reduce your divorce cost</h2>
     <ul>
-      <li><strong>Mediation before litigation:</strong> A divorce mediator ($100–$300/hr, shared cost) typically costs $2,000–$5,000 total versus $30,000–$100,000 for litigation.</li>
-      <li><strong>Online divorce services:</strong> If you've agreed on everything, services like HelloDivorce prepare all paperwork for $300–$800. Total cost: under $2,000 in most states.</li>
-      <li><strong>Limit attorney communication:</strong> Every email your attorney sends costs $50–$150. Communicate directly with your spouse where safe and save attorney time for legal strategy.</li>
-      <li><strong>Collaborative divorce:</strong> Both spouses hire collaborative attorneys who commit to settling out of court. Typically $15,000–$30,000 total vs $50,000–$100,000+ for litigation.</li>
+      <li><strong>Mediation before litigation:</strong> Private mediation commonly runs about $3,000–$8,000 total (often split between spouses), versus an average of about $10,600 for a contested divorce that settles through attorneys and $20,000 or more at trial.</li>
+      <li><strong>Online divorce services:</strong> If you've agreed on everything, online divorce services typically charge roughly $200–$900 to prepare the paperwork. Add the court filing fee.</li>
+      <li><strong>Limit attorney communication:</strong> Attorneys bill calls and emails in time increments, so batch your questions into one message. Communicate directly with your spouse where it is safe and save attorney time for legal strategy.</li>
+      <li><strong>Collaborative divorce:</strong> Both spouses hire collaborative attorneys who commit to settling out of court. If talks fail, both must hire new lawyers, so it works best when both of you want to cooperate.</li>
     </ul>
 
     <h2>Does having children make a divorce more expensive?</h2>
-    <p>Yes — significantly. Custody disputes require more attorney time, court appearances, and sometimes a guardian ad litem who charges $1,500–$5,000. A custody evaluation (if ordered by the court) alone can cost $2,500–$10,000.</p>
+    <p>Yes — significantly. Custody disputes require more attorney time, court appearances, and sometimes a guardian ad litem, who commonly charges about $1,500–$5,000 or more. A court-ordered custody evaluation commonly costs about $3,000–$10,000.</p>
 
     <h2>What is mediation and is it worth it?</h2>
-    <p>Divorce mediation uses a neutral third party to facilitate agreements. Cost: $150–$300/hour split evenly, typically 6–18 total hours = $1,000–$5,000 shared. This is dramatically less than a litigated divorce. Even if mediation only resolves some issues, it reduces the number of contested items your attorney has to argue.</p>
+    <p>Divorce mediation uses a neutral third party to facilitate agreements. Mediators typically charge $150–$400 per hour, and a full divorce mediation commonly totals about $3,000–$8,000, usually split between spouses. Court-connected mediation can be free or low-cost. This is dramatically less than a litigated divorce. Even if mediation only resolves some issues, it reduces the number of contested items your attorney has to argue.</p>
   </div>
 
   <div class="faq-card">
     <h2>Frequently Asked Questions</h2>
     <div class="faq-item">
       <div class="faq-q" role="button" aria-expanded="false">What's the cheapest way to get a divorce?<div class="faq-icon" aria-hidden="true">+</div></div>
-      <div class="faq-a">The cheapest divorce is an uncontested, self-filed divorce where both spouses agree on all terms and file the paperwork themselves. In most states this costs $200–$500 in filing fees only. An online divorce service ($300–$800) can prepare state-specific forms. Total cost: under $1,500. This only works if you genuinely agree on all issues.</div>
+      <div class="faq-a">The cheapest divorce is an uncontested, self-filed divorce where both spouses agree on all terms and file the paperwork themselves. Court filing fees run from about $80 to $450 depending on the state, and an online divorce service typically adds roughly $200–$900 for state-specific forms. Total cost is often $300–$1,500. This only works if you genuinely agree on all issues.</div>
     </div>
     <div class="faq-item">
       <div class="faq-q" role="button" aria-expanded="false">Do both spouses need a lawyer?<div class="faq-icon" aria-hidden="true">+</div></div>
@@ -1208,7 +1214,7 @@ footer a:hover{color:#fff}
     </div>
     <div class="faq-item">
       <div class="faq-q" role="button" aria-expanded="false">How long does a divorce take?<div class="faq-icon" aria-hidden="true">+</div></div>
-      <div class="faq-a">Uncontested: 3–6 months. Contested, no children: 6–12 months. Contested with children and significant assets: 12–36 months. High-conflict divorces with business assets or intense custody battles can last 3–5 years. Every month of litigation adds $2,000–$10,000 in fees.</div>
+      <div class="faq-a">Uncontested: often 3–6 months, but 6–12 months or more in states that require a long wait or separation (such as California and North Carolina). Contested, no children: 6–12 months. Contested with children and significant assets: 12–36 months. High-conflict divorces with business assets or intense custody battles can last 3–5 years. </div>
     </div>
     <div class="faq-item">
       <div class="faq-q" role="button" aria-expanded="false">What is a retainer and how does attorney billing work?<div class="faq-icon" aria-hidden="true">+</div></div>
@@ -1220,7 +1226,7 @@ footer a:hover{color:#fff}
     </div>
     <div class="faq-item">
       <div class="faq-q" role="button" aria-expanded="false">Is this calculator private?<div class="faq-icon" aria-hidden="true">+</div></div>
-      <div class="faq-a">Yes. All calculations happen entirely in your browser — nothing is sent to any server. DivorceCostBreakdown has no backend, no accounts, and no data collection. Your data auto-saves locally in your browser and is cleared with the Reset button.</div>
+      <div class="faq-a">Your inputs stay in your browser: calculations run locally and nothing you enter is sent to our servers. We have no accounts and do not collect your inputs. Your entries save on your device and are cleared with the Reset button. The site does show Google AdSense ads, which may use cookies (see the Privacy Policy).</div>
     </div>
   </div>
 
@@ -1285,9 +1291,10 @@ footer a:hover{color:#fff}
   </div>
 </section>
 
+</div>
 <footer>
   <p>© 2026 DivorceCostBreakdown &nbsp;·&nbsp; For informational purposes only &nbsp;·&nbsp; Not legal advice &nbsp;·&nbsp;
-  <a href="/privacy.html">Privacy Policy</a> &nbsp;·&nbsp; <a href="/terms.html">Terms</a> &nbsp;·&nbsp; <a href="/about.html">About</a> &nbsp;·&nbsp; <a href="/blog/">Blog</a></p>
+  <a href="/privacy.html">Privacy Policy</a> &nbsp;·&nbsp; <a href="/terms.html">Terms</a> &nbsp;·&nbsp; <a href="/about.html">About</a> &nbsp;&middot;&nbsp; <a href="/how-we-calculate/">How we calculate</a> &nbsp;·&nbsp; <a href="/blog/">Blog</a></p>
 </footer>
 
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
@@ -1305,19 +1312,20 @@ function showToast(msg,ms=2800){const t=document.getElementById('toast');t.textC
 const STATE_NAMES={CA:'California',NY:'New York',MA:'Massachusetts',NJ:'New Jersey',CT:'Connecticut',WA:'Washington',IL:'Illinois',CO:'Colorado',TX:'Texas',FL:'Florida',GA:'Georgia',NC:'North Carolina',VA:'Virginia',PA:'Pennsylvania',OH:'Ohio',MI:'Michigan',AZ:'Arizona',MN:'Minnesota',WI:'Wisconsin',MO:'Missouri',OR:'Oregon',TN:'Tennessee',MD:'Maryland',IN:'Indiana',SC:'South Carolina',KY:'Kentucky',AL:'Alabama',LA:'Louisiana',OK:'Oklahoma',UT:'Utah',NV:'Nevada',KS:'Kansas',NM:'New Mexico',IA:'Iowa',AR:'Arkansas',MS:'Mississippi',WV:'West Virginia',ID:'Idaho',NE:'Nebraska',SD:'South Dakota',ND:'North Dakota',MT:'Montana',WY:'Wyoming',AK:'Alaska',HI:'Hawaii',ME:'Maine',NH:'New Hampshire',VT:'Vermont',RI:'Rhode Island',DE:'Delaware'};
 
 // State data: [filingFee, hourlyRate, costMultiplier]
-const STATE_DATA={
-  CA:[440,400,1.5],NY:[280,420,1.5],MA:[200,380,1.4],NJ:[300,370,1.35],CT:[350,360,1.3],
-  WA:[280,330,1.25],IL:[300,340,1.2],CO:[230,320,1.2],
-  TX:[300,280,1.0],FL:[408,280,1.0],GA:[210,260,0.95],NC:[225,240,0.9],VA:[86,280,1.0],
-  PA:[200,280,1.05],OH:[175,220,0.85],MI:[175,230,0.9],AZ:[349,260,0.95],MN:[400,290,1.05],
-  WI:[184,230,0.9],MO:[163,220,0.85],OR:[287,280,1.1],TN:[184,210,0.85],MD:[165,300,1.1],
-  IN:[157,210,0.8],SC:[150,210,0.85],KY:[113,200,0.8],AL:[163,190,0.8],LA:[200,210,0.85],
-  OK:[183,200,0.82],UT:[318,240,0.9],NV:[299,260,0.95],KS:[195,210,0.82],NM:[132,210,0.85],
-  IA:[185,200,0.8],AR:[165,185,0.78],MS:[75,180,0.75],WV:[135,180,0.78],ID:[207,200,0.82],
-  NE:[158,210,0.82],SD:[95,185,0.78],ND:[80,185,0.78],MT:[170,195,0.8],WY:[70,185,0.78],
-  AK:[250,260,1.05],HI:[215,310,1.2],ME:[120,210,0.85],NH:[250,240,0.95],VT:[90,220,0.9],
-  RI:[160,260,1.0],DE:[165,260,1.0]
-};
+// [filing fee (midpoint of range), attorney $/hr, cost multiplier, minimum wait in days]. Fees: published state tables, Dec 2026 (vary by county).
+  // Rates: Clio 2026 national family-law average ($344); NY, CA, TX, OH use Clio state data. Multiplier is 1 everywhere (no unsourced state scaling).
+  const STATE_DATA={
+  AL:[250,344,1,0],AK:[250,344,1,0],AZ:[315,344,1,0],AR:[165,344,1,0],CA:[435,410,1,180],
+  CO:[235,344,1,0],CT:[360,344,1,0],DE:[165,344,1,180],FL:[410,344,1,0],GA:[215,344,1,0],
+  HI:[215,344,1,0],ID:[210,344,1,0],IL:[325,344,1,0],IN:[155,344,1,0],IA:[265,344,1,0],
+  KS:[200,344,1,0],KY:[130,344,1,0],LA:[275,344,1,180],ME:[120,344,1,0],MD:[175,344,1,0],
+  MA:[215,344,1,0],MI:[215,344,1,0],MN:[380,344,1,0],MS:[125,344,1,0],MO:[190,344,1,0],
+  MT:[185,344,1,0],NE:[160,344,1,0],NV:[325,344,1,0],NH:[250,344,1,0],NJ:[310,344,1,0],
+  NM:[150,344,1,0],NY:[335,423,1,0],NC:[225,344,1,365],ND:[80,344,1,0],OH:[300,286,1,0],
+  OK:[215,344,1,0],OR:[310,344,1,0],PA:[275,344,1,0],RI:[140,344,1,0],SC:[150,344,1,365],
+  SD:[95,344,1,0],TN:[240,344,1,0],TX:[300,375,1,0],UT:[330,344,1,0],VT:[190,344,1,0],
+  VA:[90,344,1,180],WA:[305,344,1,0],WV:[135,344,1,0],WI:[190,344,1,0],WY:[90,344,1,0]
+  };
 
 // Dark mode (from DeepSeek) — with persistence
 let isDark=ld('dark',false);
@@ -1327,7 +1335,7 @@ document.getElementById('dark-toggle').addEventListener('click',()=>{isDark=!isD
 
 // Inputs
 let divorceType=ld('type','uncontested');
-const INPUT_IDS=['state','years-married','num-children','custody-dispute','home-value','total-assets','asset-dispute','attorney-type','alimony'];
+const INPUT_IDS=['state','years-married','num-children','custody-dispute','home-value','total-assets','asset-dispute','attorney-type','alimony','rate-override'];
 
 // Load persisted inputs
 (function(){
@@ -1359,15 +1367,17 @@ function calc(){
   const assetDispute=document.getElementById('asset-dispute').value;
   const attorneyType=document.getElementById('attorney-type').value;
   const alimony=document.getElementById('alimony').value;
-  const [filingFee,hourlyRate,costMult]=STATE_DATA[state]||[250,250,1.0];
+  const [filingFee,stateRate,costMult,waitDays]=STATE_DATA[state]||[250,344,1.0,0];
+  const rateOverride=parseFloat(document.getElementById('rate-override').value)||0;
+  const hourlyRate=rateOverride>0?rateOverride:stateRate;
 
   // Uncontested
   let uFilingFee=filingFee,uOnline=0,uMed=0,uAtty=0,uMisc=Math.round(150*costMult);
   if(attorneyType==='self'){uOnline=0;uAtty=0}
-  else if(attorneyType==='online'){uOnline=Math.round(600*costMult)}
+  else if(attorneyType==='online'){uOnline=Math.round(550*costMult)}
   else if(attorneyType==='mediation'){uMed=Math.round(1500*costMult)}
-  else if(attorneyType==='collaborative'){uAtty=Math.round(hourlyRate*8*costMult)}
-  else{uAtty=Math.round(hourlyRate*6*costMult)}
+  else if(attorneyType==='collaborative'){uAtty=Math.round(hourlyRate*14*costMult)}
+  else{uAtty=Math.round(hourlyRate*10*costMult)}
   if(alimony==='agreed')uAtty+=Math.round(hourlyRate*2*costMult);
   const uTotal=uFilingFee+uOnline+uMed+uAtty+uMisc;
 
@@ -1386,7 +1396,7 @@ function calc(){
   if(alimony==='disputed')cHrs+=15;
   const cAtty=Math.round(hourlyRate*cHrs*costMult);
   const cMed=Math.round(2500*costMult),cCourt=Math.round(800*costMult),cMisc=Math.round(500*costMult);
-  const cGuard=custodyDispute==='guardian'?Math.round(3500*costMult):0;
+  const cGuard=custodyDispute==='guardian'?Math.round(3250*costMult):0;
   const cTotal=filingFee+cAtty+cMed+cCourt+cMisc+cGuard;
 
   const yourCost=divorceType==='uncontested'?uTotal:cTotal;
@@ -1396,7 +1406,9 @@ function calc(){
 
   // Duration
   let dur,durSub;
-  if(divorceType==='uncontested'&&numChildren===0&&assetDispute==='agreed'){dur='3–5 months';durSub='Mostly mandatory waiting period'}
+  if(divorceType==='uncontested'&&waitDays>=365){dur='12–18 months';durSub='Your state requires a 1-year separation first'}
+  else if(divorceType==='uncontested'&&waitDays>=180){dur='6–9 months';durSub='Your state requires about a 6-month wait or separation'}
+  else if(divorceType==='uncontested'&&numChildren===0&&assetDispute==='agreed'){dur='3–5 months';durSub='Mostly the mandatory waiting period'}
   else if(divorceType==='uncontested'){dur='4–7 months';durSub='Agreement speeds process'}
   else if(custodyDispute==='disputed'||assetDispute==='major'||assetDispute==='complex'){dur='12–36 months';durSub='Complex disputes extend timeline'}
   else{dur='6–14 months';durSub='Multiple contested issues'}
@@ -1476,26 +1488,7 @@ function calc(){
 
   // ── County-level filing fee notes (top 20 most-populated counties) ──
   const COUNTY_NOTES={
-    CA:{text:'Los Angeles County: $435 · San Diego County: $435 · Orange County: $435 · San Francisco: $435 · Alameda: $435. All CA counties use the statewide $435 fee.',show:true},
-    TX:{text:'Harris County (Houston): $338 · Dallas County: $318 · Tarrant County (Fort Worth): $310 · Travis County (Austin): $302 · Bexar County (San Antonio): $289.',show:true},
-    FL:{text:'Miami-Dade: $409 · Broward: $409 · Palm Beach: $409 · Hillsborough (Tampa): $409 · Orange (Orlando): $409. FL uses a near-uniform statewide fee.',show:true},
-    NY:{text:'New York City (all 5 boroughs): $210 · Nassau County: $210 · Suffolk County: $210 · Westchester: $210 · Erie (Buffalo): $210.',show:true},
-    IL:{text:'Cook County (Chicago): $388 · DuPage: $264 · Lake County: $264 · Will County: $264 · Collar counties average $264.',show:true},
-    PA:{text:'Philadelphia County: $350 · Allegheny (Pittsburgh): $275 · Montgomery: $230 · Bucks: $230 · Delaware: $230.',show:true},
-    OH:{text:'Franklin (Columbus): $200 · Cuyahoga (Cleveland): $200 · Hamilton (Cincinnati): $175 · Summit (Akron): $175.',show:true},
-    GA:{text:'Fulton County (Atlanta): $224 · Gwinnett: $210 · Cobb: $215 · DeKalb: $210 · Chatham (Savannah): $210.',show:true},
-    NC:{text:'Mecklenburg (Charlotte): $225 · Wake (Raleigh): $225 · Guilford (Greensboro): $225 — NC uses a uniform statewide fee.',show:true},
-    MI:{text:'Wayne (Detroit): $175 · Oakland: $175 · Macomb: $175 · Kent (Grand Rapids): $175 — MI uses a uniform statewide fee.',show:true},
-    WA:{text:'King County (Seattle): $320 · Pierce (Tacoma): $280 · Snohomish: $280 · Spokane: $260.',show:true},
-    AZ:{text:'Maricopa County (Phoenix): $349 · Pima (Tucson): $261 · Yavapai: $257 · Yuma: $257.',show:true},
-    CO:{text:'Denver County: $230 · El Paso (Colorado Springs): $230 · Arapahoe: $230 · Jefferson: $230 — CO uses a uniform statewide fee.',show:true},
-    TN:{text:'Shelby (Memphis): $184 · Davidson (Nashville): $184 · Knox (Knoxville): $184 — TN uses a uniform statewide fee.',show:true},
-    MN:{text:'Hennepin (Minneapolis): $400 · Ramsey (St. Paul): $400 · Dakota: $400 — MN uses a uniform statewide fee.',show:true},
-    MO:{text:'Jackson (Kansas City): $163 · St. Louis City: $163 · St. Louis County: $163 — MO uses a uniform statewide fee.',show:true},
-    MD:{text:'Montgomery County: $165 · Prince George\'s: $165 · Baltimore City: $165 · Baltimore County: $165 — MD uses a uniform statewide fee.',show:true},
-    WI:{text:'Milwaukee County: $184 · Dane (Madison): $184 · Waukesha: $184 — WI uses a uniform statewide fee.',show:true},
-    VA:{text:'Fairfax County: $86 · Prince William: $86 · Virginia Beach: $86 · Chesterfield: $86 — VA uses a uniform statewide fee.',show:true},
-    NJ:{text:'Bergen County: $300 · Essex: $300 · Hudson: $300 · Middlesex: $300 · Ocean: $300 — NJ uses a uniform statewide fee.',show:true},
+    CA:{text:'California uses one statewide filing fee, $435, in every county.',show:true},
   };
   const cn=COUNTY_NOTES[state];
   const cnEl=document.getElementById('county-note');
